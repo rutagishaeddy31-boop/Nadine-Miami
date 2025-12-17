@@ -1,0 +1,41 @@
+.container {
+    max-width: 1100px;   /* controls page width */
+    margin: 0 auto;      /* centers the page */
+    padding: 0 20px;     /* space on left & right */
+}
+<header>
+<header>
+    <div class="container">
+    </div>
+</header>
+<section class="hero">
+    <div class="container">
+        <h2>Luxury Jewelry Collection</h2>
+        <p>Elegant. Timeless. Made for you.</p>
+        <a class="btn" href="products.html">Shop Now</a>
+    </div>
+</section>
+<section class="products">
+    <div class="container">
+
+        <!-- products here -->
+
+    </div>
+</section>
+<section class="contact">
+    <div class="container">
+        <h2>Contact Us</h2>
+        <p>Email: info@miamistorekigali.com</p>
+        <p>Phone: +250 7XX XXX XXX</p>
+    </div>
+</section>
+.products {
+    padding: 40px 0;
+}
+
+.products .container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
